@@ -1,0 +1,286 @@
+﻿
+/* Main page styling */
+
+body {
+    margin: 0;
+    background-color: #f3e8d7;
+    font-family: Arial, sans-serif;
+    color: #493323;
+}
+
+/* Header */
+.HeaderRow {
+    background-color: #e8d2b5;
+    overflow: hidden;
+    padding: 15px 25px;
+}
+
+.HeaderRow {
+    background-color: #e8d2b5;
+    display: flex;
+    align-items: center;
+    padding: 15px 25px;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.HeaderColumnLeft {
+    width: 45%;
+    display: flex;
+    align-items: center;
+}
+
+    .HeaderColumnLeft img {
+        width: 100%;
+        max-width: 320px;
+        height: auto;
+        object-fit: contain;
+    }
+
+.HeaderColumnRight {
+    width: 55%;
+    text-align: center;
+    box-sizing: border-box;
+}
+.HeaderTitle {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    color: #54351f;
+    margin-bottom: 10px;
+}
+
+.HeaderText {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    color: #76563d;
+}
+
+/* Navigation */
+.topnav {
+    background-color: #493323;
+    padding: 15px;
+    text-align: center;
+    clear: both;
+}
+
+    .topnav a {
+        color: #f5ead9;
+        text-decoration: none;
+        padding: 12px 18px;
+        display: inline-block;
+        margin: 2px;
+    }
+
+        .topnav a:hover {
+            background-color: #a87950;
+            color: white;
+        }
+
+
+/* Main homepage content */
+
+.HomeRow {
+    overflow: hidden;
+    margin: 25px 20px;
+}
+
+.HomeLeft {
+    float: left;
+    width: 55%;
+    min-height: 350px;
+    box-sizing: border-box;
+    padding: 25px;
+    background-color: #ead8c1;
+}
+
+.HomeRight {
+    float: right;
+    width: 42%;
+    padding: 15px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.HomeTitle {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    color: #54351f;
+    margin-top: 15px;
+}
+
+.HomeText {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #594532;
+}
+
+.HomeButton {
+    display: inline-block;
+    background-color: #65442e;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    margin-top: 15px;
+    border-radius: 3px;
+}
+
+    .HomeButton:hover {
+        background-color: #98704e;
+    }
+
+.HomeRight img {
+    width: 100%;
+    height: auto;
+    max-width: 450px;
+    object-fit: contain;
+}
+
+
+@media screen and (max-width: 700px) {
+    .HomeLeft, .HomeRight {
+        float: none;
+        width: 100%;
+    }
+}
+/* Employee page */
+
+.EmployeesContent {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+    .EmployeesContent h1 {
+        font-family: Georgia, serif;
+        color: #54351f;
+        font-size: 32px;
+    }
+
+    .EmployeesContent > p {
+        color: #594532;
+        font-size: 17px;
+        line-height: 1.6;
+    }
+
+.EmployeeRow {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.EmployeeCard {
+    background-color: #ead8c1;
+    width: 280px;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 4px;
+}
+
+    .EmployeeCard img {
+        width: 100%;
+        height: 190px;
+        object-fit: cover;
+        border-radius: 3px;
+    }
+
+    .EmployeeCard h2 {
+        color: #54351f;
+        font-family: Georgia, serif;
+    }
+
+    .EmployeeCard h3 {
+        color: #98704e;
+    }
+
+    .EmployeeCard p {
+        color: #594532;
+        line-height: 1.6;
+    }
+
+
+/* Employee page */
+
+.EmployeesContent {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 35px 25px;
+}
+
+    .EmployeesContent > h1 {
+        font-family: Georgia, serif;
+        font-size: 36px;
+        color: #54351f;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+.EmployeeIntro {
+    max-width: 750px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #594532;
+}
+
+.TeamHeading {
+    font-family: Georgia, serif;
+    color: #54351f;
+    font-size: 27px;
+    text-align: center;
+    margin: 45px 0 30px;
+}
+
+.EmployeeProfile {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    background-color: #ead8c1;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-sizing: border-box;
+}
+
+    .EmployeeProfile img {
+        width: 230px;
+        height: 230px;
+        object-fit: cover;
+    }
+
+.EmployeeDetails {
+    flex: 1;
+}
+
+    .EmployeeDetails h2 {
+        font-family: Georgia, serif;
+        color: #54351f;
+        font-size: 25px;
+        margin-bottom: 5px;
+    }
+
+    .EmployeeDetails h3 {
+        color: #98704e;
+        margin-top: 5px;
+    }
+
+    .EmployeeDetails p {
+        color: #594532;
+        line-height: 1.8;
+        font-size: 16px;
+    }
+
+/* Smaller screens */
+
+@media screen and (max-width: 700px) {
+    .EmployeeProfile {
+        flex-direction: column;
+        text-align: center;
+    }
+
+        .EmployeeProfile img {
+            width: 100%;
+            max-width: 300px;
+            height: 250px;
+        }
+}
